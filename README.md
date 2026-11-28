@@ -6,7 +6,7 @@ A curated list of Python libraries used for data science.
 
 - [Machine Learning Frameworks](#machine-learning-frameworks)
 - [Scientific](#scientific)
-- [Outlier Detection](#outliter-detection)
+- [Outlier Detection](#outlier-detection)
 - [Deep Learning Frameworks](#deep-learning-frameworks)
 - [Deep Learning Tools](#deep-learning-tools)
 - [Deep Learning Projects](#deep-learning-projects)
@@ -63,7 +63,7 @@ A curated list of Python libraries used for data science.
 - [Numba](http://numba.pydata.org/) - NumPy aware dynamic Python compiler using LLVM.
 - [blaze](https://github.com/blaze/blaze) - NumPy and Pandas for databases.
 - [astropy](http://www.astropy.org/) - Astronomy and astrophysics.
-- [Biopython](http://biopython.org) - Astronomy and astrophysics.
+- [Biopython](http://biopython.org) - Tools for biological computation.
 - [PyDy](http://www.pydy.org) - Multibody Dynamics.
 - [nilearn](https://github.com/nilearn/nilearn) - NeuroImaging.
 - [patsy](https://github.com/pydata/patsy) - Describing statistical models using symbolic formulas.
@@ -219,7 +219,6 @@ A curated list of Python libraries used for data science.
 - [raccoon](https://github.com/rsheftel/raccoon) - DataFrame with fast insert and appends.
 - [kmodes](https://github.com/nicodv/kmodes) - k-modes and k-prototypes clustering algorithm.
 - [annoy](https://github.com/spotify/annoy) - Approximate Nearest Neighbors.
-- [datacleaner](https://github.com/rhiever/datacleaner) - Automatically cleans data sets and readies them for analysis.
 - [scikit-feature](https://github.com/jundongl/scikit-feature) - Filter methods for feature selection.
 - [mifs](https://github.com/danielhomola/mifs) - Parallelized Mutual Information based Feature Selection module.
 - [skggm](https://github.com/skggm/skggm) - Scikit-learn compatible estimation of general graphical models.
@@ -304,7 +303,7 @@ A curated list of Python libraries used for data science.
 - [usaddress](https://github.com/datamade/usaddress) - Parsing unstructured address strings into address components.
 - [python-phonenumbers](https://github.com/daviddrysdale/python-phonenumbers) - Python port of Google's libphonenumber.
 - [jellyfish](https://github.com/jamesturk/jellyfish) - Approximate and phonetic matching of strings.
-- [preprocessing](https://pronouncing.readthedocs.io/en/latest/) - Simple interface for the CMU Pronouncing Dictionary.
+- [pronouncing](https://pronouncing.readthedocs.io/en/latest/) - Simple interface for the CMU Pronouncing Dictionary.
 - [langid](https://github.com/saffsd/langid.py) - Stand-alone language identification system.
 - [fuzzywuzzy](https://github.com/seatgeek/fuzzywuzzy) - Fuzzy String Matching.
 - [Fuzzy](https://github.com/yougov/Fuzzy) - Soundex, NYSIIS, Double Metaphone.
@@ -329,7 +328,6 @@ A curated list of Python libraries used for data science.
 - [textblob](https://github.com/sloria/textblob) - Simple, Pythonic, text processing--Sentiment analysis, part-of-speech tagging, noun phrase extraction, translation, and more.
 - [facebook/InferSent](https://github.com/facebookresearch/InferSent) - Sentence embeddings (InferSent) and training code for NLI.
 - [nmslib](https://github.com/nmslib/nmslib) - Non-Metric Space Library.
-- [google/sentencepiece](https://github.com/google/sentencepiece) - Unsupervised text tokenizer for Neural Network-based text generation.
 - [ftfy](https://github.com/LuminosoInsight/python-ftfy) - Fixes mojibake and other glitches in Unicode text, after the fact.
 - [fletcher](https://github.com/xhochy/fletcher) - Pandas ExtensionDType/Array backed by Apache Arrow.
 - [textacy](https://github.com/chartbeat-labs/textacy) - NLP, before and after spaCy.
